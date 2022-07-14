@@ -1,1 +1,0 @@
-# Clusters: What are they and how are they usually structured?

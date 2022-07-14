@@ -1,4 +1,4 @@
-# Tips on starting with GBS data
+Tips on starting with GBS data
  - Brief outline of STACKS with link to manual.
  - Brief outline of reference guided and *de novo* SNP discovery.
  ```mermaid

@@ -1,4 +1,4 @@
-# Welcome to the Welcome-to-ConSERT wiki!
+# Welcome to the ConSERT wiki!
 
 Kia ora and welcome the the Conservation, Systematics and Evolution Research Team repository! Here, we have a brief introduction to the command line interface (CLI), data carpentry, data management, and bioinformatic tools commonly used in this group. 
 

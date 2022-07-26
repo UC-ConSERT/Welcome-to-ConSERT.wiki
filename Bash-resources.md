@@ -4,7 +4,7 @@ For most day-to-day applications we use a GUI to ineract with software and compl
 Another important reason to invest in learning the CLI is that many bioinformatic programmes can only be used in the command line. Although the initial stages of memorising specific commands and their syntax may be dauting, it is an essential skill on your journey to analysing genomic data.
 
 ### Resources
-It can be a bit daunting to remember when you may want to `ls -lh` or `pwd` or even remembering the difference between `for; do; done` and `if; then; fi` loops. Cheatsheets like [this](https://devhints.io/bash), or [this](https://github.com/RehanSaeed/Bash-Cheat-Sheet) one prepared by git master [Muhammed Rahed Saeed](https://github.com/RehanSaeed)
+It can be a bit daunting to remember when you may want to `ls -lh` or `pwd` or even remembering the difference between `for; do; done` and `if; then; fi` loops. Cheatsheets like [this](https://devhints.io/bash) prepared by devhints blog owner [@rstacruz](https://ricostacruz.com/), or [this](https://github.com/RehanSaeed/Bash-Cheat-Sheet) one prepared by git master [Muhammed Rahed Saeed](https://github.com/RehanSaeed)
 
 For a general introduction to bash in the context of bioinformatics, check out [this](https://foreal17.github.io/2019-10-10-christchurch/) Data Carpentry course. Originally hosted by NeSI and Genomics Aotearoa at the University of Canterbury, it covers everything from navigating directories to whole-genome alignment!
 

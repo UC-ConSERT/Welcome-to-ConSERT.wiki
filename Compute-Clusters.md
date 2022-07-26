@@ -1,1 +1,1 @@
-Clusters: What are they and how are they usually structured?
+Chances are you will be working with large data sets that require more RAM and storage than is readily available on a desktop computer. In this section, we briefly outline the components of a cluster (e.g., login node vs. compute nodes) and some considerations when using one. The concepts outlined in the bash, git and data management sections really start coming together here. :wink:
